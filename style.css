@@ -1,0 +1,78 @@
+/* Container */
+.container {
+  width: 90%;
+  margin: 20px auto;
+  font-family: Arial, sans-serif;
+}
+
+/* Tombol Tambah */
+.btn-tambah {
+  display: inline-block;
+  background: #28a745;
+  color: white;
+  padding: 10px 15px;
+  text-decoration: none;
+  border-radius: 5px;
+  margin-bottom: 15px;
+  font-weight: bold;
+}
+
+.btn-tambah:hover {
+  background: #218838;
+}
+
+/* Table */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+table th,
+table td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: left;
+}
+
+table th {
+  background: #f2f2f2;
+  font-weight: bold;
+}
+
+table tr:nth-child(even) {
+  background: #fafafa;
+}
+
+table img {
+  width: 80px;
+  height: auto;
+  border-radius: 5px;
+}
+
+/* Tombol Edit & Hapus */
+.btn-edit,
+.btn-hapus {
+  padding: 6px 10px;
+  color: white;
+  text-decoration: none;
+  border-radius: 4px;
+  font-size: 13px;
+  margin-right: 5px;
+}
+
+.btn-edit {
+  background: #007bff;
+}
+
+.btn-edit:hover {
+  background: #0069d9;
+}
+
+.btn-hapus {
+  background: #dc3545;
+}
+
+.btn-hapus:hover {
+  background: #c82333;
+}
